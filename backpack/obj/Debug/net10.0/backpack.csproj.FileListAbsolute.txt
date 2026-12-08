@@ -1,0 +1,16 @@
+C:\Users\FelixEdenborgh\source\repos\backpack\backpack\bin\Debug\net10.0\backpack.exe
+C:\Users\FelixEdenborgh\source\repos\backpack\backpack\bin\Debug\net10.0\backpack.deps.json
+C:\Users\FelixEdenborgh\source\repos\backpack\backpack\bin\Debug\net10.0\backpack.runtimeconfig.json
+C:\Users\FelixEdenborgh\source\repos\backpack\backpack\bin\Debug\net10.0\backpack.runtimeconfig.dev.json
+C:\Users\FelixEdenborgh\source\repos\backpack\backpack\bin\Debug\net10.0\backpack.dll
+C:\Users\FelixEdenborgh\source\repos\backpack\backpack\bin\Debug\net10.0\backpack.pdb
+C:\Users\FelixEdenborgh\source\repos\backpack\backpack\obj\Debug\net10.0\backpack.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FelixEdenborgh\source\repos\backpack\backpack\obj\Debug\net10.0\backpack.AssemblyInfoInputs.cache
+C:\Users\FelixEdenborgh\source\repos\backpack\backpack\obj\Debug\net10.0\backpack.AssemblyInfo.cs
+C:\Users\FelixEdenborgh\source\repos\backpack\backpack\obj\Debug\net10.0\backpack.csproj.CoreCompileInputs.cache
+C:\Users\FelixEdenborgh\source\repos\backpack\backpack\obj\Debug\net10.0\backpack.dll
+C:\Users\FelixEdenborgh\source\repos\backpack\backpack\obj\Debug\net10.0\refint\backpack.dll
+C:\Users\FelixEdenborgh\source\repos\backpack\backpack\obj\Debug\net10.0\backpack.pdb
+C:\Users\FelixEdenborgh\source\repos\backpack\backpack\obj\Debug\net10.0\backpack.genruntimeconfig.cache
+C:\Users\FelixEdenborgh\source\repos\backpack\backpack\obj\Debug\net10.0\ref\backpack.dll
+C:\Users\FelixEdenborgh\source\repos\backpack\backpack\obj\Debug\net10.0\backpack.csproj.Up2Date
